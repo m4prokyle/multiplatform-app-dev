@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title }} | {{ site.title }}</title>
+    {%- seo -%}
+    <link rel="stylesheet" href="{{ '/assets/css/styles.css' | relative_url }}">
+    <script defer src="{{ '/assets/js/darkmode.js' | relative_url }}"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+        <nav class="nav">
+          <a href="{{ '/' | relative_url }}">Home</a>
+          <a href="{{ '/ios' | relative_url }}">iOS</a>
+          <a href="{{ '/flutter' | relative_url }}">Flutter</a>
+          <a href="{{ '/android' | relative_url }}">Android</a>
+          <button id="darkToggle" aria-label="Toggle dark mode">🌙</button>
+        </nav>
+      </div>
+    </header>
+    <main class="container content">
+      {{ content }}
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <p>© {{ "now" | date: "%Y" }} · Multiplatform App Dev Training</p>
+      </div>
+    </footer>
+  </body>
+</html>

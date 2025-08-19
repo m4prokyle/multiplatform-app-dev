@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<article class="tutorial">
+  <h1 class="page-title">{{ page.title }}</h1>
+  <p class="platform-tag">{{ page.platform }}</p>
+  <div class="tutorial-body">
+    {{ content }}
+  </div>
+  <div class="backlinks">
+    <a href="{{ '/' | relative_url }}">&larr; Back to Home</a>
+  </div>
+</article>

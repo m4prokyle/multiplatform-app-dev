@@ -1,0 +1,42 @@
+title: Multiplatform App Dev Training
+description: iOS · Flutter · Android — side-by-side tutorials
+baseurl: ""
+url: ""
+theme: minima
+plugins:
+  - jekyll-seo-tag
+
+markdown: kramdown
+highlighter: rouge
+
+# Navigation
+collections:
+  ios:
+    output: true
+    permalink: /ios/:name
+  flutter:
+    output: true
+    permalink: /flutter/:name
+  android:
+    output: true
+    permalink: /android/:name
+
+defaults:
+  - scope:
+      path: ""
+      type: "ios"
+    values:
+      layout: tutorial
+      platform: "iOS"
+  - scope:
+      path: ""
+      type: "flutter"
+    values:
+      layout: tutorial
+      platform: "Flutter"
+  - scope:
+      path: ""
+      type: "android"
+    values:
+      layout: tutorial
+      platform: "Android"
